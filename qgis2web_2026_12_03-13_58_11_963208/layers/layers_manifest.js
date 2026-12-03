@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Clip_TutupanLahan1_b0b58640_a980_43b6_a99d_128178ea3d60","permalink":"001","dataHash":"sha256:d091499d6c85a9e316d56ee2ce61893529962200eb433a85f7d161e2aae2f426","pbfHash":null,"pbfOptions":null,"outputKey":"TutupanLahan_1"}]};
